@@ -1,0 +1,84 @@
+# run_id=run_0007 test=city_stress build=2026.12.4 driver=5.60.12 gpu=GX-3000
+2026-12-15T11:46:00.896 INFO  [render] Frame batch done, avg 39.6 fps
+2026-12-15T11:46:01.063 INFO  [loader] Loading level 8
+2026-12-15T11:46:01.464 INFO  [loader] Loading level 7
+2026-12-15T11:46:03.960 INFO  [loader] Loading level 6
+2026-12-15T11:46:06.493 INFO  [audio] Audio device initialised
+2026-12-15T11:46:09.292 INFO  [loader] Loaded 512 textures in 8930 ms
+2026-12-15T11:46:11.259 INFO  [loader] Loading level 3
+2026-12-15T11:46:13.353 INFO  [render] Frame batch done, avg 57.4 fps
+2026-12-15T11:46:15.913 INFO  [render] Frame batch done, avg 40.3 fps
+2026-12-15T11:46:16.582 INFO  [loader] Loaded 256 textures in 8560 ms
+2026-12-15T11:46:16.778 INFO  [loader] Loaded 2048 textures in 2339 ms
+2026-12-15T11:46:18.288 WARN  [render] Frame time spike: 42.3 ms
+2026-12-15T11:46:18.721 INFO  [loader] Loading level 4
+2026-12-15T11:46:21.161 WARN  [render] Frame time spike: 57.2 ms
+2026-12-15T11:46:23.983 INFO  [loader] Loading level 6
+2026-12-15T11:46:26.451 INFO  [audio] Audio device initialised
+2026-12-15T11:46:28.360 INFO  [render] Frame batch done, avg 58.9 fps
+2026-12-15T11:46:29.275 INFO  [render] Frame batch done, avg 52.9 fps
+2026-12-15T11:46:29.704 INFO  [loader] Loaded 2048 textures in 2458 ms
+2026-12-15T11:46:31.402 INFO  [loader] Loading level 5
+2026-12-15T11:46:34.257 INFO  [render] Frame batch done, avg 42.9 fps
+2026-12-15T11:46:36.258 INFO  [loader] Loading level 3
+2026-12-15T11:46:38.086 INFO  [render] Frame batch done, avg 59.1 fps
+2026-12-15T11:46:40.164 INFO  [loader] Loaded 1024 textures in 6302 ms
+2026-12-15T11:46:41.444 INFO  [loader] Loading level 1
+2026-12-15T11:46:43.750 INFO  [loader] Loading level 5
+2026-12-15T11:46:45.255 INFO  [loader] Loading level 3
+2026-12-15T11:46:46.914 INFO  [loader] Loading level 8
+2026-12-15T11:46:49.519 INFO  [render] Frame batch done, avg 31.5 fps
+2026-12-15T11:46:51.345 INFO  [loader] Loaded 256 textures in 1047 ms
+2026-12-15T11:46:54.089 WARN  [render] Frame time spike: 46.6 ms
+2026-12-15T11:46:55.378 INFO  [loader] Loading level 4
+2026-12-15T11:46:55.537 INFO  [loader] Loading level 2
+2026-12-15T11:46:56.819 INFO  [render] Frame batch done, avg 25.8 fps
+2026-12-15T11:46:58.855 INFO  [loader] Loaded 512 textures in 8043 ms
+2026-12-15T11:46:58.937 INFO  [loader] Loading level 1
+2026-12-15T11:47:00.983 INFO  [loader] Loaded 512 textures in 5205 ms
+2026-12-15T11:47:03.393 INFO  [loader] Loaded 2048 textures in 1520 ms
+2026-12-15T11:47:05.279 INFO  [render] Frame batch done, avg 50.4 fps
+2026-12-15T11:47:06.279 INFO  [loader] Loaded 2048 textures in 5814 ms
+2026-12-15T11:47:08.036 INFO  [render] Frame batch done, avg 53.0 fps
+2026-12-15T11:47:09.242 INFO  [render] Frame batch done, avg 31.1 fps
+2026-12-15T11:47:09.705 INFO  [render] Frame batch done, avg 33.2 fps
+2026-12-15T11:47:11.224 INFO  [render] Frame batch done, avg 54.0 fps
+2026-12-15T11:47:12.657 INFO  [loader] Loaded 256 textures in 6059 ms
+2026-12-15T11:47:14.162 INFO  [render] Frame batch done, avg 54.9 fps
+2026-12-15T11:47:17.105 INFO  [loader] Loading level 2
+2026-12-15T11:47:19.458 INFO  [loader] Loading level 5
+2026-12-15T11:47:22.408 INFO  [loader] Loaded 256 textures in 5144 ms
+2026-12-15T11:47:22.961 INFO  [render] Frame batch done, avg 33.6 fps
+2026-12-15T11:47:25.079 INFO  [loader] Loading level 9
+2026-12-15T11:47:26.856 INFO  [render] Frame batch done, avg 57.1 fps
+2026-12-15T11:47:29.700 INFO  [loader] Loaded 512 textures in 1243 ms
+2026-12-15T11:47:31.135 INFO  [loader] Loaded 2048 textures in 7327 ms
+2026-12-15T11:47:33.538 INFO  [loader] Loading level 5
+2026-12-15T11:47:34.872 INFO  [audio] Audio device initialised
+2026-12-15T11:47:37.151 INFO  [render] Frame batch done, avg 56.1 fps
+2026-12-15T11:47:38.436 INFO  [loader] Loading level 9
+2026-12-15T11:47:39.648 INFO  [loader] Loading level 1
+2026-12-15T11:47:41.909 INFO  [render] Frame batch done, avg 59.5 fps
+2026-12-15T11:47:43.486 INFO  [loader] Loading level 5
+2026-12-15T11:47:45.880 INFO  [render] Frame batch done, avg 53.2 fps
+2026-12-15T11:47:47.364 INFO  [loader] Loaded 2048 textures in 6463 ms
+2026-12-15T11:47:49.529 INFO  [loader] Loaded 2048 textures in 7740 ms
+2026-12-15T11:47:49.914 INFO  [loader] Loading level 9
+2026-12-15T11:47:51.613 INFO  [render] Frame batch done, avg 45.5 fps
+2026-12-15T11:47:53.370 INFO  [render] Frame batch done, avg 49.9 fps
+2026-12-15T11:47:55.587 INFO  [loader] Loading level 6
+2026-12-15T11:47:56.123 INFO  [render] Frame batch done, avg 37.9 fps
+2026-12-15T11:47:56.800 INFO  [loader] Loading level 3
+2026-12-15T11:47:57.432 INFO  [render] Frame batch done, avg 56.1 fps
+2026-12-15T11:47:57.490 INFO  [loader] Loading level 8
+2026-12-15T11:47:58.923 INFO  [render] Frame batch done, avg 42.7 fps
+2026-12-15T11:48:01.705 INFO  [loader] Loaded 256 textures in 8097 ms
+2026-12-15T11:48:03.374 INFO  [loader] Loaded 1024 textures in 1375 ms
+2026-12-15T11:48:05.766 INFO  [render] Frame batch done, avg 47.5 fps
+2026-12-15T11:48:08.178 INFO  [render] Frame batch done, avg 42.6 fps
+2026-12-15T11:48:08.964 WARN  [render] Frame time spike: 54.0 ms
+2026-12-15T11:48:11.499 INFO  [loader] Loaded 2048 textures in 5824 ms
+2026-12-15T11:48:12.288 INFO  [loader] Loaded 2048 textures in 8042 ms
+2026-12-15T11:48:13.026 INFO  [loader] Loading level 3
+2026-12-15T11:48:13.317 INFO  [render] Frame batch done, avg 50.0 fps
+2026-12-15T11:48:14.677 INFO  [loader] Loading level 4

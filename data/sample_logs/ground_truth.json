@@ -1,0 +1,42 @@
+{
+  "run_0001": [],
+  "run_0002": [
+    "gpu_oom"
+  ],
+  "run_0003": [
+    "gpu_oom"
+  ],
+  "run_0004": [
+    "gpu_oom",
+    "shader_timeout"
+  ],
+  "run_0005": [
+    "shader_timeout"
+  ],
+  "run_0006": [],
+  "run_0007": [],
+  "run_0008": [],
+  "run_0009": [
+    "driver_crash"
+  ],
+  "run_0010": [
+    "gpu_oom"
+  ],
+  "run_0011": [],
+  "run_0012": [],
+  "run_0013": [],
+  "run_0014": [
+    "shader_timeout"
+  ],
+  "run_0015": [
+    "missing_asset"
+  ],
+  "run_0016": [],
+  "run_0017": [
+    "shader_timeout",
+    "driver_crash"
+  ],
+  "run_0018": [],
+  "run_0019": [],
+  "run_0020": []
+}

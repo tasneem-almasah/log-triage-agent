@@ -1,0 +1,98 @@
+[
+  {
+    "id": "KI-001",
+    "title": "Out of video memory on 6 GB GPUs",
+    "symptom": "Out of video memory: failed to allocate 1024 MB",
+    "root_cause": "The high texture preset needs more than 6 GB of video memory",
+    "fix": "Use the medium texture preset on GPUs with 6 GB or less",
+    "affected": ["GX-3000"]
+  },
+  {
+    "id": "KI-002",
+    "title": "Shader compile timeouts on driver 5.61.09",
+    "symptom": "Shader compile timeout after 4200 ms (pipeline 0x1c2f)",
+    "root_cause": "A shader compiler bug in driver 5.61.09 makes large pipelines compile very slowly",
+    "fix": "Roll back to driver 5.61.02 until the next driver release",
+    "affected": ["5.61.09"]
+  },
+  {
+    "id": "KI-003",
+    "title": "Missing texture files in build 2026.12.4",
+    "symptom": "Asset not found: assets/level3/tex_412.dds",
+    "root_cause": "The asset packaging step skipped the level texture folder in build 2026.12.4",
+    "fix": "Rebuild with the fixed packaging script, or use build 2026.12.3",
+    "affected": ["2026.12.4"]
+  },
+  {
+    "id": "KI-004",
+    "title": "Driver crash (device removed) under heavy load",
+    "symptom": "Device removed: driver stopped responding",
+    "root_cause": "The GPU took too long on one frame, so the operating system reset the driver",
+    "fix": "Increase the driver timeout on test machines and report the frame to the driver team",
+    "affected": ["5.60.12", "5.61.02", "5.61.09"]
+  },
+  {
+    "id": "KI-005",
+    "title": "Benchmark FPS below baseline after power settings changed",
+    "symptom": "Benchmark result 41.3 fps is below baseline 60.0 fps",
+    "root_cause": "The test machine was in power saving mode, which lowers GPU clock speeds",
+    "fix": "Set the machine to high performance mode before running benchmarks",
+    "affected": ["GX-3000", "GX-5000", "GX-7000"]
+  },
+  {
+    "id": "KI-006",
+    "title": "Shader cache corrupted after interrupted run",
+    "symptom": "Failed to load shader cache: checksum mismatch (pipeline 0x3a91)",
+    "root_cause": "A previous run was killed while writing the shader cache, leaving a broken file",
+    "fix": "Delete the shader cache folder before the next run",
+    "affected": ["GX-3000", "GX-5000", "GX-7000"]
+  },
+  {
+    "id": "KI-007",
+    "title": "System memory exhausted during level load",
+    "symptom": "Out of system memory: failed to allocate 2048 MB for level streaming",
+    "root_cause": "Test machines with 8 GB of RAM cannot hold two levels in memory at once",
+    "fix": "Run benchmarks on machines with at least 16 GB of RAM",
+    "affected": ["2026.12.1", "2026.12.2"]
+  },
+  {
+    "id": "KI-008",
+    "title": "Result upload fails with network timeout",
+    "symptom": "Failed to upload results: connection timed out after 30000 ms",
+    "root_cause": "The results server is unreachable from the test lab during nightly maintenance",
+    "fix": "Retry the upload after 02:00, or schedule runs outside the maintenance window",
+    "affected": []
+  },
+  {
+    "id": "KI-009",
+    "title": "Test machine disk full",
+    "symptom": "Failed to write capture file: no space left on device",
+    "root_cause": "Old frame captures are never cleaned up and fill the disk",
+    "fix": "Delete captures older than 7 days before each run",
+    "affected": []
+  },
+  {
+    "id": "KI-010",
+    "title": "Audio device not found on headless test machines",
+    "symptom": "Audio device initialisation failed: no output device found",
+    "root_cause": "Test machines have no speakers or audio driver installed",
+    "fix": "Start the game with the --no-audio flag on test machines",
+    "affected": []
+  },
+  {
+    "id": "KI-011",
+    "title": "FPS drop with ray tracing enabled on GX-3000",
+    "symptom": "Benchmark result 22.4 fps is below baseline 60.0 fps",
+    "root_cause": "The GX-3000 is too slow for the ray tracing preset used in the benchmark",
+    "fix": "Use a separate, lower baseline for the GX-3000 or turn off ray tracing for it",
+    "affected": ["GX-3000"]
+  },
+  {
+    "id": "KI-012",
+    "title": "Wrong asset path on Windows test machines",
+    "symptom": "Failed to open assets\\level2\\tex_118.dds",
+    "root_cause": "Asset paths were built with backslashes and fail on the Linux file server",
+    "fix": "Build asset paths with forward slashes in the loader",
+    "affected": ["2026.12.2"]
+  }
+]
